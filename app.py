@@ -211,12 +211,26 @@ st.set_page_config(
 st.markdown(
     """
     <style>
-    .block-container {padding-top: 1.5rem;}
+    .stApp {
+        background:
+            radial-gradient(ellipse at 12% 8%, rgba(153, 225, 207, 0.28), transparent 36%),
+            radial-gradient(ellipse at 92% 18%, rgba(157, 208, 226, 0.24), transparent 34%),
+            linear-gradient(145deg, #f0f7f5 0%, #f5f8fc 52%, #eef6f7 100%);
+    }
+    .block-container {padding-top: 1.5rem; padding-bottom: 2.5rem;}
+    section[data-testid="stSidebar"] {
+        background: linear-gradient(180deg, #e4f3ee 0%, #e9f1f7 100%);
+        border-right: 1px solid rgba(15, 118, 110, 0.12);
+    }
     div[data-testid="stMetric"] {
-        background: #ffffff;
-        border: 1px solid #eee6ef;
+        background: rgba(255, 255, 255, 0.88);
+        border: 1px solid rgba(15, 118, 110, 0.13);
         border-radius: 12px;
         padding: 14px;
+        box-shadow: 0 5px 18px rgba(24, 49, 58, 0.05);
+    }
+    div[data-testid="stMetric"] label {
+        color: #46636a;
     }
     </style>
     """,
